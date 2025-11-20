@@ -57,3 +57,7 @@ We also trained a **Recurrent Neural Network (RNN)** on the same preprocessed da
 
 - Mohamed Amine DELIM
 - Sami Ilyas NOUICER
+
+## Report
+
+🔗 [Full report (French)](https://github.com/AmineDelim/Twitter-Sentiment-Analysis/blob/main/Report_FR.pdf)
